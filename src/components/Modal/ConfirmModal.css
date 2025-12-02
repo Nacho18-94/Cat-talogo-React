@@ -1,0 +1,36 @@
+.modal-backdrop {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 420px
+}
+
+.modal-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px
+}
+
+.confirm-btn {
+    background: #c0392b;
+    color: #fff;
+    padding: 8px 12px
+}
+
+.cancel-btn {
+    background: #ddd;
+    padding: 8px 12px
+}

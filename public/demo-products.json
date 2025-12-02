@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Camiseta Básica",
+    "price": 19.99,
+    "description": "Camiseta de algodón, cómoda y ligera",
+    "category": "clothing",
+    "image": "https://via.placeholder.com/300x300.png?text=Camiseta"
+  },
+  {
+    "id": 2,
+    "title": "Jeans Clásicos",
+    "price": 49.99,
+    "description": "Jeans clásicos para uso diario",
+    "category": "clothing",
+    "image": "https://via.placeholder.com/300x300.png?text=Jeans"
+  }
+]

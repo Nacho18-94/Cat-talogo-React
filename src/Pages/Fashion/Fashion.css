@@ -1,0 +1,27 @@
+.fashion-hero {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    color: white;
+    text-align: center;
+    padding: 4rem 2rem;
+    margin-bottom: 2rem;
+}
+
+.fashion-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+    .fashion-hero {
+        padding: 2.5rem 1rem;
+    }
+
+    .fashion-hero h1 {
+        font-size: 2rem;
+    }
+}
+
+.fashion-hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}

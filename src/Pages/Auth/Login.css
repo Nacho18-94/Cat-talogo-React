@@ -1,0 +1,41 @@
+.login-page {
+    max-width: 480px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e6ebef;
+}
+
+.login-form label {
+    display: block;
+    margin-bottom: 8px
+}
+
+.login-form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px
+}
+
+.login-form .error {
+    color: #c00;
+    margin-bottom: 8px
+}
+
+.login-form button {
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.login-form button[type="submit"] {
+    background: #3498db;
+    color: #fff;
+}
+
+.login-form button[type="submit"]:hover {
+    background: #2980b9;
+}
